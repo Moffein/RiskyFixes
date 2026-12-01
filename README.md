@@ -24,14 +24,10 @@ Vanilla-Compatible, some tweaks are client-side, some are server-side. Check the
 	- Fixed item cooldown being calculated as if it has +1 stacks.
 - Symbiotic Scorpion no longer procs on self damage.
 - Charged Perforator now inherits crit instead of rerolling.
-- Breaching Fin no longer reapplies its damage bonus in the same proc chain.
 - Fixed Elusive Antler nullref.
 - Fixed Longstanding Solitude nullref.
 
 ## Survivor Fixes
-	
-- Acrid
-	- Now has spawn protection at the start of a run.
 	
 - Artificer
 	- Primary projectiles no longer disappear at range.
@@ -52,12 +48,6 @@ Vanilla-Compatible, some tweaks are client-side, some are server-side. Check the
 	
 - REX
 	- Fixed errors related to utility skills.
-	
-- CHEF
-	- Dice double damage duration and minimum return duration now scale with attack speed.
-	
-- False Son
-	- Lunar Ruin no longer reapplies its damage bonus in the same proc chain.
 
 ## Artifact Fixes
 
@@ -74,14 +64,8 @@ Vanilla-Compatible, some tweaks are client-side, some are server-side. Check the
 	
 - Clay Dunestrider and Grandparent and Lynx Totem
 	- Ghosts no longer teamkill players.
-	
-- Mithrix (Phase 4)
-	- No longer skippable.
 
 - Solus Invalidator death nullref fixed.
-
-- DLC4 Secret Boss
-	- No longer spoils players when pinged.
 	
 ## Stage Fixes
 

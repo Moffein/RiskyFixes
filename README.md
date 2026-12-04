@@ -28,6 +28,9 @@ Vanilla-Compatible, some tweaks are client-side, some are server-side. Check the
 - Fixed Longstanding Solitude nullref.
 
 ## Survivor Fixes
+
+- Commando
+	- Sabotage no longer loses projectiles at high attack speeds.
 	
 - Artificer
 	- Primary projectiles no longer disappear at range.
